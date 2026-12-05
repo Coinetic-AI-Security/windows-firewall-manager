@@ -53,7 +53,7 @@ Windows 8 / Windows Server 2012 or later (the NetSecurity module), Windows Power
 
 - [How to manage Windows Firewall: rules, backup and reset](https://coinetic.io/manage-windows-firewall) - the guide these tools belong to
 - [Blocked by Windows Firewall? See what is blocked and allow it](https://coinetic.io/windows-firewall-blocked)
-- [Windows Server hardening checklist](https://coinetic.io/windows-server-hardening-checklist) and the matching [hardening check script](https://github.com/Coinetic-AI-Security/windows-hardening-tools)
+- [Windows Server hardening checklist](https://coinetic.io/windows-server-hardening-checklist)
 
 ## Watching the firewall around the clock
 
