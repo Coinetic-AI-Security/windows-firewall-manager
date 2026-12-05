@@ -24,7 +24,7 @@
 
     "Listening" is not the same as "reachable from the internet": the Windows Firewall, your router or a cloud
     security group decide that. Use this list to see what COULD be reached, then check your firewall rules
-    (Get-FirewallRuleReport.ps1, Find-RiskyFirewallRules.ps1).
+    (Get-FirewallRuleReport.ps1).
 
     The script CHANGES NOTHING. Run it as administrator to see the program path of system services.
 
